@@ -52,6 +52,7 @@ mockthiest/
 │   ├── package.json        # Backend dependencies
 │   └── uploads/           # Temporary storage for uploaded PDFs
 ├── frontend/
+index.html
 │   ├── src/
 │   │   ├── mockthiest_platform.jsx  # Main React component
 │   │   ├── index.css       # Tailwind CSS styles
