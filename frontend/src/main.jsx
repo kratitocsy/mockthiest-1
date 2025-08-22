@@ -4,7 +4,7 @@ import MockthiestDashboard from './mockthiest_platform.jsx';
 import './index.css';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
-    <React.StrictMode>
+  <React.StrictMode>
     <MockthiestDashboard />
-    </React.StrictMode>
+  </React.StrictMode>
 );
