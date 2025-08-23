@@ -19,12 +19,12 @@ export default function MockthiestDashboard() {
     useEffect(() => {
     const fetchData = async () => {
         try {
-        const testsRes = await fetch("http://localhost:5000/tests");
+        const testsRes = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/tests);
         if (!testsRes.ok) throw new Error("Failed to fetch tests");
         const testsData = await testsRes.json();
         setTestHistory(testsData);
 
-        const analyticsRes = await fetch("http://localhost:5000/analytics");
+        const analyticsRes = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/analytics);
         if (!analyticsRes.ok) throw new Error("Failed to fetch analytics");
         setAnalytics(await analyticsRes.json());
         } catch (err) {
@@ -61,7 +61,7 @@ export default function MockthiestDashboard() {
         const formData = new FormData();
         formData.append("pdf", file);
 
-        const res = await fetch("http://localhost:5000/upload", {
+        const res = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/upload", {
         method: "POST",
         body: formData,
         });
@@ -108,7 +108,7 @@ export default function MockthiestDashboard() {
     const submitTest = async () => {
     if (!currentTest) return;
     try {
-        const res = await fetch("http://localhost:5000/submit-test", {
+        const res = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/submit-test", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
