@@ -10,7 +10,7 @@
     "express": "^4.22.1",
     "pdf2json": "^1.2.1",
     "cors": "^2.8.5",
-    "multer": "^2.0.2"
+    "multer": "^2.2.0"
   },
   "devDependencies": {},
   "author": "",
